@@ -1,0 +1,38 @@
+name: Refresh profile graphics
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-graphics
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Install image renderer
+        run: python3 -m pip install --disable-pip-version-check Pillow==11.3.0
+
+      - name: Generate analytics and light/dark contribution snakes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_profile.py
+
+      - name: Publish changed graphics
+        run: |
+          git add assets/overview.svg assets/overview-mobile.svg assets/streak.svg assets/streak-mobile.svg assets/languages.svg assets/languages-mobile.svg assets/activity.svg assets/activity-mobile.svg assets/snake-light.svg assets/snake-dark.svg assets/typing.gif assets/typing-mobile.gif assets/snake-light.gif assets/snake-dark.gif
+          if git diff --cached --quiet; then
+            echo "Profile graphics are current."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "chore: refresh profile graphics"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

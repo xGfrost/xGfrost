@@ -1,27 +1,93 @@
-# 💫 About Me:
-🔭 I’m currently working on backend systems, enterprise applications, and monitoring dashboards.<br><br>👯 I’m looking to collaborate on open-source projects and scalable backend solutions.<br><br>🤝 I’m looking for help with distributed systems, cloud infrastructure, and advanced system architecture.<br><br>🌱 I’m currently learning system design, database optimization, DevOps, and software security.<br><br>💬 Ask me about Laravel, PHP, Node.js, TypeScript, RESTful APIs, MySQL, and PostgreSQL.<br><br>⚡ Fun fact: I have a creative background in 3D design, but my passion lies in building reliable, secure, and efficient backend systems.
+<!-- GitHub profile: xGfrost -->
+<div align="center">
+  <img src="assets/banner.svg" width="700" alt="xGfrost — Backend Developer. A minimal systems diagram connects API, database, and infrastructure nodes." />
+  <br />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/typing-mobile.gif" />
+    <img src="assets/typing.gif" width="600" alt="Typing animation cycling through Backend Developer, Building Reliable Systems, API and Database Engineering, System Architecture Enthusiast, and Exploring Cloud and DevOps." />
+  </picture>
+</div>
 
+## About
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/YH3qmYySx) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Fadelakbar528) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/muh-fadel-akbar) 
+I build backend systems, enterprise applications, and monitoring dashboards. I’m interested in RESTful APIs, database engineering, software architecture, and application security. I’m learning more about database optimization, cloud infrastructure, and DevOps automation.
 
-# 💻 Tech Stack:
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=xGfrost&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=xGfrost&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=xGfrost&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I welcome collaboration on open-source projects and scalable backend solutions. My background in 3D design and UI/UX complements my engineering work.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=xGfrost&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## Featured projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+- **[ASIKAPI](https://github.com/xGfrost/ASIKAPI)** — TypeScript API using Express, Prisma, and Clerk authentication.
+- **[Inventory Management Website Training](https://github.com/xGfrost/Inventory-Management-Website-Training)** — Inventory application built with Next.js, PostgreSQL, Prisma, and authentication tooling.
+- **[Laravelrestfulapi](https://github.com/xGfrost/Laravelrestfulapi)** — Laravel REST API practice project with registration, login, and user endpoints.
+- **[project_prisma](https://github.com/xGfrost/project_prisma)** — Express backend using Prisma, with Bruno API requests in the repository.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=xGfrost&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+## Technology stack
 
----
-[![](https://komarev.com/ghpvc/?username=xGfrost&icon=0&color=0)](https://visitcount.itsvg.in)
+**Backend development**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+`Laravel` `Node.js` `Express.js` `RESTful APIs`
+
+**Database & ORM**
+
+`PostgreSQL` `MySQL` `SQLite` `Prisma` `Sequelize`
+
+**Programming languages**
+
+`PHP` `TypeScript` `Python`
+
+**Frontend development**
+
+`Next.js` `HTML5` `CSS3` `Tailwind CSS`
+
+**Development & deployment**
+
+`Git` `GitHub` `Vercel` `Postman` `NPM` `PNPM`
+
+**Creative & additional**
+
+`Blender` `Figma` `Canva` `Arduino`
+
+## GitHub activity
+
+The graphics below are generated from GitHub's profile and contribution data. Repository and language figures exclude forks. Language share reflects the size of languages detected across public repositories, not proficiency.
+
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/overview-mobile.svg" />
+    <img src="assets/overview.svg" width="600" alt="GitHub overview: public repositories, stars across public repositories, and contributions in the last year." />
+  </picture>
+  <br />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/streak-mobile.svg" />
+    <img src="assets/streak.svg" width="600" alt="Current and longest contribution streak in the last year, based on GitHub's contribution calendar." />
+  </picture>
+  <br />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/languages-mobile.svg" />
+    <img src="assets/languages.svg" width="600" alt="Most-used languages by byte size across public repositories." />
+  </picture>
+  <br />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg" />
+    <img src="assets/activity.svg" width="600" alt="Contribution activity over the last year, with each square representing one day." />
+  </picture>
+</div>
+
+### Contribution path
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.gif" />
+    <img src="assets/snake-dark.gif" width="600" alt="Animated snake crossing xGfrost's GitHub contribution calendar; the path follows actual contribution days." />
+  </picture>
+</div>
+
+## Connect
+
+<a href="https://discord.gg/YH3qmYySx"><img src="assets/social-discord.svg" width="105" alt="Discord" /></a>
+<a href="https://instagram.com/Fadelakbar528"><img src="assets/social-instagram.svg" width="105" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/muh-fadel-akbar"><img src="assets/social-linkedin.svg" width="105" alt="LinkedIn" /></a>
+
+<div align="center">
+  <img src="assets/footer.svg" width="600" alt="xGfrost — building reliable systems." />
+</div>

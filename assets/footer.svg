@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="58" viewBox="0 0 600 58" role="img" aria-labelledby="title">
+  <title id="title">xGfrost — building reliable systems</title>
+  <path d="M0 10H600" stroke="#30363D"/>
+  <path d="M0 10H86" stroke="#58A6FF" stroke-width="2"/>
+  <text x="0" y="42" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">xGfrost</text>
+  <text x="600" y="42" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">BUILDING RELIABLE SYSTEMS</text>
+</svg>

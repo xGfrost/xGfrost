@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="224" viewBox="0 0 700 224" role="img" aria-labelledby="title desc">
+  <title id="title">xGfrost — Backend Developer</title>
+  <desc id="desc">A minimal engineering diagram links an API to a database and infrastructure.</desc>
+  <style>
+    .trace { stroke-dasharray: 3 9; animation: flow 18s linear infinite; }
+    .pulse { animation: pulse 4s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -120; } }
+    @keyframes pulse { 50% { opacity: .42; } }
+    @media (prefers-reduced-motion: reduce) { .trace, .pulse { animation: none; } }
+  </style>
+  <rect x=".5" y=".5" width="699" height="223" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <path d="M0 56H700M0 112H700M0 168H700M70 0V224M140 0V224M210 0V224M280 0V224M350 0V224M420 0V224M490 0V224M560 0V224M630 0V224" stroke="#161B22"/>
+  <path d="M34 34h18m-9-9v18" stroke="#58A6FF" stroke-width="1.5"/>
+  <text x="68" y="39" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">SYSTEMS / ENGINEERING</text>
+  <text x="34" y="118" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="-2">xGfrost<tspan fill="#58A6FF">.</tspan></text>
+  <text x="37" y="151" fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="1">Backend Developer</text>
+  <path d="M36 183H307" stroke="#30363D"/>
+  <text x="37" y="204" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">API  /  DATA  /  INFRASTRUCTURE</text>
+  <g fill="none" stroke="#30363D" stroke-width="1.5">
+    <rect x="445" y="58" width="72" height="38" rx="5" fill="#161B22"/>
+    <rect x="563" y="58" width="100" height="38" rx="5" fill="#161B22"/>
+    <rect x="503" y="143" width="100" height="38" rx="5" fill="#161B22"/>
+    <path class="trace" d="M517 77h46M613 96v26h-60v21M481 96v26h72" stroke="#58A6FF"/>
+  </g>
+  <g fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" text-anchor="middle">
+    <text x="481" y="82">API</text><text x="613" y="82">DATABASE</text><text x="553" y="167">CLOUD</text>
+  </g>
+  <circle class="pulse" cx="553" cy="122" r="3" fill="#58A6FF"/>
+</svg>

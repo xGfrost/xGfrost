@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="62" viewBox="0 0 600 62" role="img" aria-labelledby="title desc">
+  <title id="title">Backend focus</title>
+  <desc id="desc">A rotating typed line names five areas of backend engineering.</desc>
+  <style>
+    text.line { font: 18px ui-monospace, SFMono-Regular, Consolas, monospace; fill: #F0F6FC; opacity: 0; animation: type 25s steps(28,end) infinite; }
+    text.first { opacity: 1; }
+    text.second { animation-delay: 5s; }
+    text.third { animation-delay: 10s; }
+    text.fourth { animation-delay: 15s; }
+    text.fifth { animation-delay: 20s; }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    @keyframes type { 0% { opacity: 1; clip-path: inset(0 100% 0 0); } 14% { opacity: 1; clip-path: inset(0 0 0 0); } 19% { opacity: 1; clip-path: inset(0 0 0 0); } 20%, 100% { opacity: 0; clip-path: inset(0 0 0 0); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { text.line, .cursor { animation: none; } text.line { opacity: 0; } text.first { opacity: 1; } }
+  </style>
+  <rect x=".5" y=".5" width="599" height="61" rx="8" fill="#161B22" stroke="#30363D"/>
+  <text x="20" y="38" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" fill="#58A6FF">&gt;</text>
+  <text class="line first" x="44" y="38">Backend Developer</text>
+  <text class="line second" x="44" y="38">Building Reliable Systems</text>
+  <text class="line third" x="44" y="38">API &amp; Database Engineering</text>
+  <text class="line fourth" x="44" y="38">System Architecture Enthusiast</text>
+  <text class="line fifth" x="44" y="38">Exploring Cloud &amp; DevOps</text>
+  <rect class="cursor" x="550" y="22" width="2" height="19" fill="#58A6FF"/>
+</svg>
